@@ -1,59 +1,85 @@
-# MeetingAppFrontend
+# Toplantı Uygulaması (MeetingApp) Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.2.0.
+Bu proje [Angular CLI](https://github.com/angular/angular-cli) sürüm 20.2.0 ile oluşturulmuştur.
 
-## Development server
+## Proje Hakkında
 
-To start a local development server, run:
+Toplantı Uygulaması, kullanıcıların hesap oluşturabildiği, giriş yapabildiği ve toplantıları görüntüleyebildiği bir web uygulamasıdır. Uygulama şu özelliklere sahiptir:
+
+- Kullanıcı kaydı ve girişi
+- Toplantı listesini görüntüleme
+- E-posta gönderme fonksiyonu
+- Bootstrap 5.3.7 ile modern kullanıcı arayüzü
+
+## Geliştirme Sunucusu
+
+Yerel geliştirme sunucusunu başlatmak için aşağıdaki komutu çalıştırın:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Sunucu başladıktan sonra, tarayıcınızı açın ve `http://localhost:4200/` adresine gidin. Kaynak dosyalarında herhangi bir değişiklik yaptığınızda uygulama otomatik olarak yeniden yüklenecektir.
 
-## Code scaffolding
+## Proje Yapısı
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Uygulama şu temel modüllerden oluşmaktadır:
+
+- **Auth**: Kimlik doğrulama işlemlerini (giriş, kayıt) içerir
+- **Meetings**: Toplantı listesi ve toplantı yönetimi işlevlerini içerir
+- **User**: Kullanıcı profili ve ayarları
+- **Shared**: Tüm uygulama genelinde paylaşılan bileşenler
+
+## Kod İskelesi Oluşturma
+
+Angular CLI, güçlü kod iskelesi oluşturma araçları içerir. Yeni bir bileşen oluşturmak için aşağıdaki komutu çalıştırın:
 
 ```bash
-ng generate component component-name
+ng generate component bileşen-adı
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Kullanılabilir şematiklerin (bileşenler, direktifler veya borular gibi) tam listesi için aşağıdaki komutu çalıştırın:
 
 ```bash
 ng generate --help
 ```
 
-## Building
+## Derleme
 
-To build the project run:
+Projeyi derlemek için aşağıdaki komutu çalıştırın:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Bu, projenizi derleyecek ve derleme çıktılarını `dist/` dizininde saklayacaktır. Varsayılan olarak, üretim derlemesi uygulamanızı performans ve hız için optimize eder.
 
-## Running unit tests
+## Unit Testlerin Çalıştırılması
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+[Karma](https://karma-runner.github.io) test çalıştırıcısı ile birim testleri yürütmek için aşağıdaki komutu kullanın:
 
 ```bash
 ng test
 ```
 
-## Running end-to-end tests
+## Uçtan Uca (E2E) Testlerin Çalıştırılması
 
-For end-to-end (e2e) testing, run:
+Uçtan uca (e2e) testler için aşağıdaki komutu çalıştırın:
 
 ```bash
 ng e2e
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Angular CLI, varsayılan olarak uçtan uca test çerçevesi ile birlikte gelmez. İhtiyaçlarınıza uygun bir test çerçevesi seçebilirsiniz.
 
-## Additional Resources
+## Bağımlılıklar
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Uygulama aşağıdaki temel bağımlılıkları kullanmaktadır:
+
+- Angular 20.2.0
+- Bootstrap 5.3.7
+- RxJS 7.8.0
+
+## Ek Kaynaklar
+
+Angular CLI kullanımı hakkında daha fazla bilgi için, ayrıntılı komut referansları dahil olmak üzere [Angular CLI Genel Bakış ve Komut Referansı](https://angular.dev/tools/cli) sayfasını ziyaret edin.
